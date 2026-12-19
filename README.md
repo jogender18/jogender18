@@ -27,9 +27,10 @@
 
 | Project | What it does |
 | --- | --- |
+| [**pixora-sheild**]([https://github.com/jogender18/Pixora-Shield-])| detects faces and optional license plates, and produces an MP4 with those regions blurred. |
 | [**Sahayak**](https://github.com/jogender18/sahayak) | AI-powered wage agreement generator with voice input, PDF export, and QR verification |
 | [**Chinntu**](https://github.com/jogender18/Chinntu) | Modular AI assistant backend built around composable intelligence primitives |
-| [**Portfolio**](https://jogender18.github.io/) | Interactive portfolio with a 3D hero and a live network-map background |
+
 
 ## Toolkit I'm growing
 
